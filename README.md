@@ -378,12 +378,7 @@ Este projeto está licenciado sob a MIT License - veja o arquivo LICENSE para de
 - Sui Foundation pelo framework incrível
 - Move Language pela segurança e expressividade
 - Comunidade Sui Brasil pelo suporte
-
-## 📞 Contato
-
-- GitHub: [@yourusername]
-- Twitter: [@yourhandle]
-- Discord: SuiCollectibles#0000
+- Gustavo Fontes (github.com/gustavo-f0ntz) pelas orientações
 
 ---
 
